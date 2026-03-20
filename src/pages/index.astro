@@ -1,11 +1,75 @@
 ---
-import Welcome from '../components/Welcome.astro';
 import Layout from '../layouts/Layout.astro';
-
-// Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
-// Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
 ---
 
-<Layout>
-	<Welcome />
+<Layout>	
+	<a href="#" class="funny-link">משהו מצחיק</a>
+	<a href="#" class="listen-link">משהו לשמוע</a>
+	<a href="#" class="calm-link">רגע של רוגע</a>
+	<a href="#" class="pinuk-link">פינוק קטן לנפש</a>
 </Layout>
+
+<style>
+	.funny-link {
+		position: fixed;
+		left: 2rem;
+		top: 10%;
+		font-size: 1.5rem;
+		font-weight: bold;
+		color: #000000;
+		font-family: 'Gadi Almog', serif;
+		cursor: pointer;
+		direction: rtl;		
+	}
+
+	.funny-link:hover {
+		color: #D2691E;
+	}
+
+	.listen-link {
+		position: fixed;
+		left: 4rem;
+		top: 60%;
+		font-size: 1.5rem;
+		font-weight: bold;
+		color: #000000;
+		font-family: 'Gadi Almog', serif;
+		cursor: pointer;
+		direction: rtl;		
+	}
+
+	.listen-link:hover {
+		color: #D2691E;
+	}
+
+	.calm-link {
+		position: fixed;
+		bottom: 3rem;
+		left: 50%;
+		font-size: 1.5rem;
+		font-weight: bold;
+		color: #000000;
+		font-family: 'Gadi Almog', serif;
+		cursor: pointer;
+		direction: rtl;		
+	}
+
+	.calm-link:hover {
+		color: #D2691E;
+	}
+	.pinuk-link {
+		position: fixed;
+		right: 5%;
+		top: 55%;		
+		font-size: 1.5rem;
+		font-weight: bold;
+		color: #000000;
+		font-family: 'Gadi Almog', serif;
+		cursor: pointer;
+		direction: rtl;		
+	}
+
+	.pinuk-link:hover {
+		color: #D2691E;
+	}
+</style>

@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: 'Gadi Almog';
+  src: url('/fonts/gadi-almog-regular-aaa.woff2') format('woff2');
+  font-weight: normal;
+  font-style: normal;
+}
