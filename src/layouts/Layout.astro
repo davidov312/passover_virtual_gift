@@ -10,7 +10,8 @@ const base = import.meta.env.BASE_URL;
 		<title>פסח שמח</title>
 	</head>
 	<body>
-		<object data={`${base}/passover.svg`.replace('//', '/')} type="image/svg+xml" id="bg" aria-hidden="true"></object>
+		<object data={`${base}/passover.svg`.replace('//', '/')} type="image/svg+xml" id="bg-desktop" aria-hidden="true"></object>
+		<object data={`${base}/passover_mobile.svg`.replace('//', '/')} type="image/svg+xml" id="bg-mobile" aria-hidden="true"></object>
 		<slot />
 	</body>
 </html>
@@ -23,7 +24,7 @@ const base = import.meta.env.BASE_URL;
 		height: 100%;
 	}
 
-	#bg {
+	#bg-desktop, #bg-mobile {
 		position: fixed;
 		top: 0;
 		left: 0;
@@ -32,5 +33,14 @@ const base = import.meta.env.BASE_URL;
 		z-index: -1;
 		border: none;
 		pointer-events: none;
+	}
+
+	#bg-mobile {
+		display: none;
+	}
+
+	@media (max-width: 768px) and (orientation: portrait) {
+		#bg-desktop { display: none; }
+		#bg-mobile  { display: block; }
 	}
 </style>
