@@ -10,7 +10,7 @@ const base = import.meta.env.BASE_URL;
 		<title>פסח שמח</title>
 	</head>
 	<body>
-		<object data={`${base}passover.svg`} type="image/svg+xml" id="bg" aria-hidden="true"></object>
+		<object data={`${base}/passover.svg`.replace('//', '/')} type="image/svg+xml" id="bg" aria-hidden="true"></object>
 		<slot />
 	</body>
 </html>
